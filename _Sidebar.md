@@ -10,3 +10,4 @@
 
 ## Twitch bot credentials
 * [Twitch token](https://github.com/OrangutanGaming/Discord-bots/wiki/Twitch-Integration)
+* [Twitch Client ID](https://github.com/OrangutanGaming/Discord-bots/wiki/Twitch-Integration#client-id)
