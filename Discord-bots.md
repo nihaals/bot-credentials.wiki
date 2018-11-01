@@ -7,3 +7,7 @@
 5. Click [Add Bot](https://i.imgur.com/5VNncWA.png)
 6. Click [Yes, do it!](https://i.imgur.com/lNXneiv.png)
 7. [Copy](https://i.imgur.com/vaAK8jo.png) the token
+
+# Client ID
+
+[Copy](https://i.imgur.com/vaAK8jo.png) the Client ID
