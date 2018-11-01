@@ -10,3 +10,7 @@
 6. Click `Headers`.
 7. Scroll down to request headers and find where it says `authorization:`.
 8. Copy the text after that, it should look something like `R6GCGOhZAHYczpkWZNw0`. Make sure not to copy the `content-length`. This is your token.
+
+# How do I get my client id?
+
+Get the user id of your account. See [getting a Discord id](https://github.com/OrangutanGaming/Discord-bots/wiki/Getting-a-Discord-ID)
