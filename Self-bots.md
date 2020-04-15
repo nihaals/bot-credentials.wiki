@@ -1,4 +1,4 @@
-**Note: Self-bots are against Discord's TOS and you may be banned. If you want to use one, you might want to avoid using your main account.**
+**Note: Self-bots are against Discord's TOS and you may be banned.**
 
 # How do I get my token?
 
@@ -13,4 +13,4 @@
 
 # How do I get my client id?
 
-Get the user id of your account. See [getting a Discord id](https://github.com/OrangutanGaming/Discord-bots/wiki/Getting-a-Discord-ID)
+Get the user id of your account. See [getting a Discord ID](https://github.com/nihaals/Discord-bots/wiki/Getting-a-Discord-ID)
